@@ -3,7 +3,7 @@
  "package": "civis",
  "version": "1.0.0",
  "title": "مكتبة civis للغة APL",
- "description": "مكتبة civis للغة APL. كلمات عربية للغة APL تلف حزمة civis.",
+ "description": "التعامل مع واجهة Civis بأسماء عربية: فتح الجلسة وبناء عنوان الواجهة.",
  "entry": "civis_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
